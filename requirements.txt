@@ -3,3 +3,6 @@ pandas
 numpy
 plotly
 jinja2
+joblib
+scikit-learn
+lightgbm

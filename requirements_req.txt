@@ -1,0 +1,16 @@
+numpy
+pandas<3
+pyarrow
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+joblib
+pandas-datareader
+arch
+quantile-forest
+lightgbm
+catboost
+tensorflow
+chronos-forecasting
